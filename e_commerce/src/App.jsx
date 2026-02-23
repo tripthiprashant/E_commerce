@@ -1,6 +1,7 @@
 
 import { HomePage } from './pages/HomePage'
 import { Routes , Route} from 'react-router'
+import { CheckoutPage } from  './pages/CheckoutPage'
 
 import './App.css'
 
@@ -9,11 +10,11 @@ function App() {
   return (
     <>
     <Routes>
-      < Route index element={<HomePage />}/>
-      <Route path="checkout" element={<div>hi</div>}/>
+      < Route path="/" element={<HomePage/>}/>
+      <Route path="checkout" element={<CheckoutPage/>}/>
     </Routes>
     </>
   )
 }
 
-export default App
+export default App 
