@@ -1,8 +1,13 @@
+import axios from "axios";
 import { Header } from '../components/header';
 import { products } from '../../starting_code/data/products'
-
 import './HomePage.css';
+
 export function HomePage(){
+  axios.get('http://localhost:3000/api/products')
+   .then((respone)=>{
+    console.log(respone.data);
+   });
   return(
     <>
         <Header/>
